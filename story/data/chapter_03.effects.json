@@ -1,0 +1,60 @@
+{
+  "choices": {
+    "C3_SENTRY": {
+      "A": [],
+      "B": [
+        "flag SENTRY_REMEMBERS true"
+      ],
+      "C": [
+        "relation kirana -1"
+      ]
+    },
+    "C3_DOCUMENTS": {
+      "A": [],
+      "B": [
+        "flag HALCYON_NOTE true"
+      ],
+      "C": [
+        "flag BOX_SEEN true",
+        "flag NOISE_IN_STUDY true"
+      ]
+    },
+    "C3_MARIANNA": {
+      "A": [
+        "debt D13 open 1",
+        "relation marianna +1"
+      ],
+      "B": [
+        "debt D13 open 2"
+      ],
+      "C": [
+        "debt D13 open 1"
+      ]
+    },
+    "C3_BROOKE": {
+      "A": [
+        "relation brooke +1"
+      ],
+      "B": [
+        "relation brooke +2"
+      ],
+      "C": [
+        "relation brooke +1"
+      ]
+    }
+  },
+  "ledger": {
+    "Voce aperta: Sandokan deve la vita a Brooke.": [
+      "debt D16 open 1"
+    ]
+  },
+  "scene_end": {
+    "3": [
+      "flag C3_CALENDAR true"
+    ],
+    "4": [
+      "debt D12 open 2 hidden",
+      "debt D10 open 3 hidden"
+    ]
+  }
+}

@@ -1,0 +1,190 @@
+# NOMI DELLE VARIABILI (italiano e inglese)
+
+Documento di servizio. Tabella di corrispondenza tra i nomi usati finora e i nomi inglesi, ora in uso in tutti i documenti, nei dati e negli strumenti. I nomi dei personaggi (per esempio `C3_BROOKE`, `C8_HALE`, `C14_TOMAS`, `PANGLIMA_LADI`) restano uguali. Le sigle `Cn_` (capitolo) e `Pn_` (prologo) restano uguali.
+
+I debiti si chiamano sempre D1-D18 (D come *debt*). Le scelte di dialogo si chiamano `C5_Q1`, `C5_Q2`, `C5_Q3` (Q come *question*).
+
+## Scelte (per capitolo)
+
+| Italiano | Inglese |
+|----------|---------|
+| `P1_ABBORDAGGIO` | `P1_BOARDING` |
+| `P2_PASSEGGERI` | `P2_PASSENGERS` |
+| `P3_FINALE` | `P3_FINAL` |
+| `C1_RISO` | `C1_RICE` |
+| `C2_DISEGNO` | `C2_DRAWING` |
+| `C2_PISTA` | `C2_LEAD` |
+| `C2_SCACCHI` | `C2_CHESS` |
+| `C2_SILENZIO` | `C2_SILENCE` |
+| `C3_CALENDARIO` | `C3_CALENDAR` |
+| `C3_DOCUMENTI` | `C3_DOCUMENTS` |
+| `C3_MONETA` | `C3_COIN` |
+| `C3_SENTINELLA` | `C3_SENTRY` |
+| `C4_INTERROGATORIO` | `C4_INTERROGATION` |
+| `C4_SCELTA` | `C4_CHOICE` |
+| `C4_VARIANTE` | `C4_VARIANT` |
+| `C5_CONSIGLIO` | `C5_COUNCIL` |
+| `C5_FILO` | `C5_THREAD` |
+| `C5_MESSAGGIO` | `C5_MESSAGE` |
+| `C6_COFANETTO_APERTO` | `C6_BOX_OPENED` |
+| `C6_COFANETTO_POSTO` | `C6_BOX_PLACED` |
+| `C6_CONCESSIONE` | `C6_CONCESSION` |
+| `C6_CONFESSIONE` | `C6_CONFESSION` |
+| `C6_GIUDIZIO` | `C6_VERDICT` |
+| `C6_LETTERA` | `C6_LETTER` |
+| `C7_REGISTRO` | `C7_REGISTER` |
+| `C7_RIPARAZIONE` | `C7_REPARATION` |
+| `C7_RISPOSTA` | `C7_ANSWER` |
+| `C7_SUPERSTITI` | `C7_SURVIVORS` |
+| `C8_ARGOMENTO` | `C8_TOPIC` |
+| `C8_CATTURA` | `C8_CAPTURE` |
+| `C8_COLPA` | `C8_GUILT` |
+| `C8_DESTINAZIONE` | `C8_DESTINATION` |
+| `C8_SILENZIO` | `C8_SILENCE` |
+| `C9_BARCA` | `C9_BOAT` |
+| `C9_CELLA` | `C9_CELL` |
+| `C9_CHIAVE` | `C9_KEY` |
+| `C9_CONFESSIONE` | `C9_CONFESSION` |
+| `C9_COPERTURA` | `C9_COVER` |
+| `C9_DIVERSIVO` | `C9_DIVERSION` |
+| `C9_ESITO` | `C9_OUTCOME` |
+| `C9_PARTITA` | `C9_CHESS` |
+| `C9_RISPOSTA` | `C9_ANSWER` |
+| `C10_APERTURA` | `C10_OPENING` |
+| `C10_CHININO` | `C10_QUININE` |
+| `C10_CRANE_PARLATO` | `C10_CRANE_TALKED` |
+| `C10_LEGAME` | `C10_BOND` |
+| `C10_RAPPORTO` | `C10_REPORT` |
+| `C10_REGISTRO` | `C10_LOG` |
+| `C10_REGISTRO_POSSESSO` | `C10_LOG_POSSESSION` |
+| `C10_RICEVIMENTO` | `C10_RECEPTION` |
+| `C10_SILENZIO` | `C10_SILENCE` |
+| `C10_YANEZ_SA` | `C10_YANEZ_KNOWS` |
+| `C11_ARMI` | `C11_ARMS` |
+| `C11_CAPI` | `C11_CHIEFS` |
+| `C11_DOMANDE` | `C11_QUESTIONS` |
+| `C11_REGISTRO_CONFRONTO` | `C11_LOG_CONFRONTATION` |
+| `C11_REGISTRO_CONFRONTO_PELL` | `C11_LOG_CONFRONTATION_PELL` |
+| `C11_RISPOSTA` | `C11_ANSWER` |
+| `C11_VERITA` | `C11_TRUTH` |
+| `C12_CONFESSA` | `C12_CONFESSES` |
+| `C12_CONVERSAZIONE` | `C12_CONVERSATION` |
+| `C12_DISEGNO` | `C12_DRAWING` |
+| `C12_PENSIERO` | `C12_THOUGHT` |
+| `C12_RACCONTO` | `C12_ACCOUNT` |
+| `C12_REGISTRO` | `C12_LOG` |
+| `C12_SCOPERTA` | `C12_DISCOVERY` |
+| `C13_APPROCCIO` | `C13_APPROACH` |
+| `C13_ARRIVO` | `C13_ARRIVAL` |
+| `C13_FINALE` | `C13_CLASH` |
+| `C13_PAGINA` | `C13_PAGE` |
+| `C13_YANEZ_AVVISO` | `C13_YANEZ_WARNING` |
+| `C14_DIRLO` | `C14_TELLS` |
+| `C14_MOVENTE` | `C14_MOTIVE` |
+| `C14_OFFERTA_PELL` | `C14_PELL_OFFER` |
+| `C14_PERDONO` | `C14_FORGIVENESS` |
+| `C14_VERITA` | `C14_TRUTH` |
+| `C15_CONSIGLIO` | `C15_COUNCIL` |
+| `C15_PENA` | `C15_PENALTY` |
+| `C15_REGISTRO_RESTITUITO` | `C15_LOG_RETURNED` |
+| `C15_RISCATTO` | `C15_RESCUE` |
+| `C15_RISPOSTA_PELL` | `C15_PELL_ANSWER` |
+| `C16_FUSIONE` | `C16_MERGE` |
+| `C16_REGISTRO` | `C16_LOG` |
+| `C16_TERMINI` | `C16_TERMS` |
+
+## Variabili derivate
+
+| Italiano | Inglese |
+|----------|---------|
+| `ATTACCO_ALLA_LUNA` | `MOON_ATTACK` |
+| `BROOKE_HA_DETTO_GOLETTA` | `BROOKE_TOLD_SCHOONER` |
+| `BROOKE_SA_CHE_MARIANNA_HA_IL_REGISTRO` | `BROOKE_KNOWS_MARIANNA_HAS_LOG` |
+| `BROOKE_SA_CHE_MARIANNA_SA` | `BROOKE_KNOWS_MARIANNA_KNOWS` |
+| `CAPI_CONSEGNATI` | `CHIEFS_HANDED_OVER` |
+| `CLAUSOLA_ARMI` | `ARMS_CLAUSE` |
+| `COFANETTO_VISTO` | `BOX_SEEN` |
+| `CONVOGLIO_ASSALTO` | `CONVOY_RAIDED` |
+| `CRANE_PARLATO` | `CRANE_TALKED` |
+| `CRANE_USATO` | `CRANE_USED` |
+| `D1_STATO_FINALE` | `D1_FINAL_STATE` |
+| `D9_NOTA_A_SANDOKAN` | `D9_KNOWN_TO_SANDOKAN` |
+| `DAENG_ACCUSATO` | `DAENG_ACCUSED` |
+| `DAENG_STATO` | `DAENG_STATE` |
+| `DELEGA_A_YANEZ` | `DELEGATE_TO_YANEZ` |
+| `DOMANI_ATTIVO` | `TOMORROW_ACTIVE` |
+| `FAMIGLIA_GIRO` | `GIRO_FAMILY` |
+| `FILO_CEDUTE` | `THREAD_BROKEN` |
+| `FILO_INCRINATURE` | `THREAD_CRACKED` |
+| `FLOTTA_HALLAM` | `HALLAM_FLEET` |
+| `GIRO_BATOL_STATO` | `GIRO_BATOL_STATE` |
+| `GIRO_VISTO` | `GIRO_SEEN` |
+| `HALCYON_NOTA` | `HALCYON_NOTE` |
+| `HALE_DETTO` | `HALE_SAID` |
+| `HARCOURT_COMANDO` | `HARCOURT_COMMAND` |
+| `HARCOURT_RUPTURA_MARINA` | `HARCOURT_BREAK_WITH_NAVY` |
+| `ISMAIL_PARI` | `ISMAIL_AS_EQUAL` |
+| `KIRANA_STATO` | `KIRANA_STATE` |
+| `KITTO_PARLATO_CON_MARIANNA` | `KITTO_TALKED_WITH_MARIANNA` |
+| `KITTO_VIVO` | `KITTO_ALIVE` |
+| `LETTERA_DI_TOMAS` | `TOMAS_LETTER` |
+| `LUNA_PIENA` | `FULL_MOON` |
+| `MARIANNA_ARRIVA` | `MARIANNA_ARRIVES` |
+| `MARIANNA_HA_IL_DISEGNO` | `MARIANNA_HAS_DRAWING` |
+| `MARIANNA_HA_LETTO_IL_RETRO` | `MARIANNA_READ_BACK` |
+| `MARIANNA_ORIENTAMENTO` | `MARIANNA_LEANING` |
+| `MARIANNA_SA_BROOKE_HA_LETTO` | `MARIANNA_KNOWS_BROOKE_READ` |
+| `MARIANNA_SA_MERIDIAN` | `MARIANNA_KNOWS_MERIDIAN` |
+| `ORDINE_DI_PELL` | `PELL_ORDER` |
+| `PELL_AP_RIVELATA` | `PELL_AP_REVEALED` |
+| `PELL_FURIOSO` | `PELL_FURIOUS` |
+| `RAMBAI_RANCORE` | `RAMBAI_GRUDGE` |
+| `RAMBAI_SI_STACCA` | `RAMBAI_BREAKS_AWAY` |
+| `RAPPORTO_ROTTO` | `RELATION_BROKEN` |
+| `REEVE_STATO` | `REEVE_STATE` |
+| `REGISTRO_CONSEGNATO_A` | `LOG_GIVEN_TO` |
+| `REGISTRO_POSSESSO` | `LOG_POSSESSION` |
+| `RUMORE_NELLO_STUDIO` | `NOISE_IN_STUDY` |
+| `SANDOKAN_SA_DISEGNO` | `SANDOKAN_KNOWS_DRAWING` |
+| `SANDOKAN_SA_TOMAS` | `SANDOKAN_KNOWS_TOMAS` |
+| `SANDOKAN_VA_A_SULAWESI` | `SANDOKAN_GOES_TO_SULAWESI` |
+| `SCOPERTA_DISEGNO` | `DRAWING_DISCOVERY` |
+| `SENTINELLA_RICORDA` | `SENTRY_REMEMBERS` |
+| `TRAPPOLA_ATTIVA` | `TRAP_ACTIVE` |
+| `YANEZ_DISEGNO` | `YANEZ_DRAWING` |
+| `YANEZ_HA_DETTO_ANNE` | `YANEZ_SAID_ANNE` |
+| `YANEZ_SA_ANNE` | `YANEZ_KNOWS_ANNE` |
+| `YANEZ_SA_TOMAS` | `YANEZ_KNOWS_TOMAS` |
+
+## Parole singole (nel testo dei documenti)
+
+| Italiano | Inglese |
+|----------|---------|
+| `ACQUERELLO` | `WATERCOLOR` |
+| `DIFESA` | `DEFENSE` |
+| `FINALE` | `ENDING` |
+| `LEGAME` | `BOND` |
+| `OFFERTA` | `OFFER` |
+| `PAGINA` | `PAGE` |
+
+## Sintassi degli effetti
+
+| Italiano | Inglese |
+|----------|---------|
+| `rapporto` | `relation` |
+| `umore` | `mood` |
+| `debito` | `debt` |
+| `conta` | `count` |
+| `azzera` | `reset` |
+| `apri` | `open` |
+| `paga` | `pay` |
+| `rompi` | `break` |
+| `converti` | `convert` |
+| `peso` | `weight` |
+| `nascosta` | `hidden` |
+| `vero / falso` | `true / false` |
+| `famiglie` | `families` |
+| `falchi` | `hawks` |
+| `flotta` | `fleet` |
+| `aperta / pagata / rotta / convertita / assente` | `open / paid / broken / converted / absent` |
+| `scelte / registro / inizio_scena / fine_scena (JSON)` | `choices / ledger / scene_start / scene_end` |

@@ -1,4 +1,4 @@
-# CAPITOLO 3: IL BALLO DI LABUAN
+# CHAPTER 3: THE BALL AT LABUAN
 
 Personaggio giocabile: **Sandokan**. Modo di gioco: infiltrazione sociale, furtività, dialogo. Durata prevista: circa 50 minuti.
 
@@ -9,11 +9,11 @@ Obiettivo reale: guardare in faccia l'uomo che gli dà la caccia, senza sapere c
 
 Nota di struttura: è il capitolo in cui nascono due fili centrali, Marianna e Brooke, e in cui Sandokan scopre per caso un dettaglio che il giocatore non dimenticherà: la Compagnia vuole distruggere un documento, e Brooke si rifiuta.
 
-Formato: sceneggiatura. **[SCELTA]** indica un punto in cui il giocatore decide. **[INDIZIO]** indica qualcosa che finisce nel taccuino di Sandokan.
+Formato: sceneggiatura. **[CHOICE]** indica un punto in cui il giocatore decide. **[CLUE]** indica qualcosa che finisce nel taccuino di Sandokan.
 
 ---
 
-## SCENA 1: LA BANCHINA
+## SCENE 1: THE QUAY
 
 **ESTERNO. PORTO DI LABUAN. SERA.**
 
@@ -67,7 +67,7 @@ Non è per questo che siamo venuti.
 
 ---
 
-## SCENA 2: IL SALONE
+## SCENE 2: THE SALON
 
 **INTERNO. SALONE DELLA RESIDENZA DEL GOVERNATORE, LABUAN. NOTTE.**
 
@@ -90,7 +90,7 @@ Sto respirando.
 
 *Dall'altra parte della sala, su un divano dorato, un uomo in gilet impeccabile e occhiali tondi, ALDOUS PELL, conversa con due ufficiali. Non ride mai. Sandokan lo nota senza capire perché: è l'unico a guardare la stanza come si guarda un registro di cassa.*
 
-**[INDIZIO]** *Un uomo con occhiali tondi, in compagnia di ufficiali. Non beve. Guarda la sala come un contabile.*
+**[CLUE]** *Un uomo con occhiali tondi, in compagnia di ufficiali. Non beve. Guarda la sala come un contabile.*
 
 *Un valletto passa con un vassoio. Una porta laterale si apre, e dal fondo del corridoio arriva una voce:*
 
@@ -102,6 +102,12 @@ Eccellenza, i vostri ospiti per la polka.
 *Sandokan lo guarda senza voltarsi. Quando Brooke gli passa accanto, non lo nota. O finge di non notarlo.*
 
 **KIRANA**
+(piano, con un cenno alla giovane con il taccuino)
+La signorina Guillonk. I pescatori la chiamano la Perla di Labuan, da quando ha curato mezza isola durante la febbre. Segretaria, interprete, e l'unica persona qui che sa dove Brooke tiene le cose.
+
+*Sandokan segue il cenno con lo sguardo, e lo ritira troppo tardi.*
+
+**KIRANA**
 (piano)
 Ora.
 
@@ -109,13 +115,13 @@ Ora.
 
 ---
 
-## SCENA 3: LO STUDIO
+## SCENE 3: THE STUDY
 
 **INTERNO. CORRIDOIO E STUDIO DEL GOVERNATORE. POCO DOPO.**
 
 *Un corridoio buio, illuminato da una lampada. Una sentinella dorme in piedi, appoggiata a un fucile. Il giocatore può scegliere come superarla.*
 
-**[SCELTA, come passare la sentinella]**
+**[CHOICE, come passare la sentinella]**
 - **A. Silenzio e ombra.** Furtività. Più lento, nessuna traccia.
 - **B. Farsi passare per un ospite smarrito.** Una breve conversazione con la sentinella, che lo accompagna, ma poi lo ricorda.
 - **C. Distrarla con Kirana.** Kirana fa cadere un vassoio al piano di sotto. Rumore, la sentinella corre giù, ma Kirana si espone.
@@ -126,17 +132,17 @@ Ora.
 
 *Il giocatore cerca il cassetto con il doppio fondo. Lo trova dopo qualche prova. Dentro, un foglio con tre colonne: date, rotte, carichi. Un calendario di convogli, scritto di pugno, con inchiostro di tre colori.*
 
-**[INDIZIO]** *Il calendario dei convogli di riso della Compagnia. Il prossimo parte da Singapore tra undici giorni.*
+**[CLUE]** *Il calendario dei convogli di riso della Compagnia. Il prossimo parte da Singapore tra undici giorni.*
 
 *Accanto al cassetto, sul piano della scrivania, ci sono alcuni documenti sparsi, probabilmente lasciati da qualcuno in fretta.*
 
-**[SCELTA, cosa fare dei documenti]**
+**[CHOICE, cosa fare dei documenti]**
 - **A. Prendere solo il calendario e andarsene.** Pulito e sicuro.
 - **B. Scorrere i documenti.** Tra le carte ce n'è una intestata "P. & Associati": un elenco di noleggi riservati. In fondo, tra altri, una riga: "Goletta *Halcyon*, consegne varie, ordini diretti P." Sandokan non sa cosa significhi.
 - **C. Cercare di aprire un cofanetto di lacca chiuso a chiave, sulla libreria.** Ha un sigillo di ceralacca con le iniziali J.B. e la scritta "Atti riservati. Inchiesta *Meridian*". Troppo grande per portarlo via. Nel tentativo, Sandokan fa rumore.
 
-**[INDIZIO, se B]** *Una goletta di nome* Halcyon *è noleggiata da "P." per consegne riservate.*
-**[INDIZIO, se C]** *Un cofanetto sigillato dal governatore, con la scritta "Inchiesta* Meridian*". Contiene qualcosa di importante, e non è possibile prenderlo.*
+**[CLUE, if B]** *Una goletta di nome* Halcyon *è noleggiata da "P." per consegne riservate.*
+**[CLUE, if C]** *Un cofanetto sigillato dal governatore, con la scritta "Inchiesta* Meridian*". Contiene qualcosa di importante, e non è possibile prenderlo.*
 
 *Voci in corridoio. Sandokan ha pochi secondi: sceglie di nascondersi dietro un paravento cinese, accanto al grande armadio.*
 
@@ -196,13 +202,13 @@ Lo capisco benissimo, Aldous. È questo che mi rovina.
 
 *I due escono. La porta si chiude. Nel paravento, Sandokan ha trattenuto il fiato per tutto il tempo. Esce lentamente.*
 
-**[INDIZIO]** *La Compagnia vuole che il governatore distrugga un registro legato alla* Meridian*. Brooke si rifiuta, ma non lo apre. Il registro è sigillato.*
+**[CLUE]** *La Compagnia vuole che il governatore distrugga un registro legato alla* Meridian*. Brooke si rifiuta, ma non lo apre. Il registro è sigillato.*
 
 *Sandokan esamina la stanza un'ultima volta. Poi prende il calendario e scende.*
 
 ---
 
-## SCENA 4: LA PORTA
+## SCENE 4: THE DOOR
 
 **INTERNO. SALONE DELLA RESIDENZA. NOTTE.**
 
@@ -253,7 +259,7 @@ E perché devo chiedervi una cosa. Voi navigate da quelle parti. Avete sentito p
 
 *Il rumore della sala si allontana. Sandokan sente il proprio respiro. Non cambia espressione. Ma è un attimo troppo lungo.*
 
-**[SCELTA, come rispondere a Marianna]**
+**[CHOICE, come rispondere a Marianna]**
 - **A. "È andata a fuoco. Non so altro."** Una verità parziale, e ne nasce una nuova crepa. Lei capisce che sa più di quanto dica.
 - **B. "Non ne so niente."** Una bugia. Lei lo guarda un momento di più. Non la crede, ma sceglie di non dirlo.
 - **C. "Perché lo chiedete a me?"** Una domanda al posto di una risposta. Marianna annota qualcosa nel taccuino.
@@ -263,13 +269,13 @@ E perché devo chiedervi una cosa. Voi navigate da quelle parti. Avete sentito p
 *Prima che aggiunga altro, una voce, calda e un po' teatrale, interviene alle loro spalle.*
 
 **BROOKE**
-Marianna, stai di nuovo interrogando gli ospiti. Perdonatela, signore. Ha ereditato da suo padre l'abitudine di non accontentarsi delle risposte.
+Marianna, stai di nuovo interrogando gli ospiti. Perdonatela, signore. Ha ereditato da suo padre, Lord Guillonk, l'abitudine di non accontentarsi delle risposte.
 
 *Brooke è tornato. Il sorriso è quello di prima, ma per un istante, un secondo, quando guarda Sandokan, qualcosa passa sul suo viso: riconoscimento, e subito dopo un calcolo. Sandokan non lo vede. Ma Marianna sì.*
 
 ---
 
-## SCENA 5: IL GIARDINO
+## SCENE 5: THE GARDEN
 
 **ESTERNO. GIARDINO DELLA RESIDENZA. NOTTE.**
 
@@ -284,7 +290,7 @@ Don Alfonso, mercante di Macao.
 Sì.
 
 **BROOKE**
-Certo. Mi fecero il vostro ritratto, qualche anno fa, da qualcuno che vi aveva visto una volta sola, da lontano, su un ponte in fiamme. Diceva che avevate gli occhi di una tigre.
+Certo. Mi fecero il vostro ritratto, qualche anno fa, da qualcuno che vi aveva visto una volta sola, da lontano, su un ponte in fiamme. Diceva che avevate gli occhi di una tigre. Nei rapporti dell'ammiragliato siete "la Tigre della Malesia": un titolo teatrale, che ho sempre trovato eccessivo.
 (un passo avanti, piano)
 Direi che aveva torto. Avete l'aria di uno che non dorme da dieci notti.
 
@@ -307,7 +313,7 @@ Ho visto teste appese ai soffitti delle case lunghe, signor Sandokan. Ho visto u
 (si ferma)
 Voi ve lo chiedete mai?
 
-**[SCELTA, come rispondere a Brooke]**
+**[CHOICE, come rispondere a Brooke]**
 - **A. Con orgoglio: "Non rispondo ai vostri esami."** Brooke sorride. È la risposta che si aspettava, e gli piace. Non per questo si ferma.
 - **B. Con onestà: "Sì. Ogni notte."** Brooke si ferma, colpito. Per un istante, i due uomini si guardano senza armatura.
 - **C. Con sfida: "Voi vi sporcate le mani. Io le ho sporche da prima di voi."** Brooke annuisce lentamente. Lo prende per un avversario, non per un barbaro.
@@ -346,7 +352,7 @@ Questa non vale niente. È di Sarawak. Se la trovate in tasca, a Mompracem, rico
 
 *Gliela porge. Sandokan la prende. Non sa perché.*
 
-**[REGISTRO]** *Voce aperta: Sandokan deve la vita a Brooke.*
+**[LEDGER]** *Voce aperta: Sandokan deve la vita a Brooke.*
 
 **BROOKE**
 La voglio vivo, Tigre. Non per giustizia. Perché mi serve.
@@ -355,7 +361,7 @@ La voglio vivo, Tigre. Non per giustizia. Perché mi serve.
 
 ---
 
-## SCENA 6: IL CANCELLO
+## SCENE 6: THE GATE
 
 **ESTERNO. CANCELLO POSTERIORE DELLA RESIDENZA. NOTTE FONDA.**
 
@@ -406,7 +412,7 @@ Che non lo so ancora. È la prima volta in anni che non lo so.
 
 ---
 
-## SCENA 7: LA BAIA
+## SCENE 7: THE BAY
 
 **ESTERNO. BARCA BUGIS, BAIA DI LABUAN. ALBA.**
 
@@ -449,20 +455,20 @@ I libri che nessuno distrugge sono quelli che prima o poi qualcuno legge.
 
 *Sul mare, il sole sorge, con una luce bassa e arancione.*
 
-**DISSOLVENZA IN NERO.**
+**FADE TO BLACK.**
 
-**FINE DEL CAPITOLO 3.**
+**END OF CHAPTER 3.**
 
 ---
 
-## NOTE DI GIOCO
+## GAME NOTES
 
-### Meccaniche
+### Mechanics
 - **Infiltrazione sociale**: nel salone il giocatore parla con gli invitati per raccogliere informazioni sulla casa, sulle guardie e sulle persone. Tutto è facoltativo, ma ogni invitato dà un pezzo.
 - **Furtività**: la sentinella e il paravento sono le due sezioni di rischio. Essere scoperti non è un fallimento: porta a una versione diversa della scena 4, in cui Marianna e Brooke arrivano prima, e la conversazione è meno libera.
 - **Ascolto nascosto**: la scena del paravento non è interattiva, ma il giocatore può decidere in anticipo cosa cercare nello studio, e questo determina cosa ascolterà e cosa saprà.
 
-### Registro dei Debiti: cosa si apre qui
+### Debt Ledger: what opens here
 | Voce | Come si apre | Peso iniziale |
 |------|--------------|---------------|
 | **D13, Sandokan deve a Marianna la verità sul *Meridian*** | Sempre, quando lei chiede (scena 4). | 1 se risposta A, 2 se B (una bugia pesa di più), 1 se C. |
@@ -470,7 +476,7 @@ I libri che nessuno distrugge sono quelli che prima o poi qualcuno legge.
 | *(voce nascosta)* **D12, Brooke deve a Marianna la verità sul registro e sulle lettere** | Aperta in silenzio. Il giocatore la scopre nel capitolo 6. | 2 |
 | *(voce nascosta)* **D10, Marianna deve a Clara il registro del faro** | Aperta in silenzio: Marianna sa che esiste il cofanetto sigillato e non l'ha ancora aperto. Il giocatore la scopre nel capitolo 12. | 3 |
 
-### Rapporti (fiducia personale, separata dai debiti)
+### Relations (personal trust, separate from debts)
 | Scelta | Effetto |
 |--------|---------|
 | **Con Marianna: A** (verità parziale) | Marianna +1, perché la verità parziale è rispetto. |
@@ -481,14 +487,14 @@ I libri che nessuno distrugge sono quelli che prima o poi qualcuno legge.
 | **Con Brooke: C** (sfida) | Brooke +1, e un rapporto da avversari: più duro, più sincero. |
 | **Sentinella** | Se scoperto, Marianna +0 e Brooke arrivano in scena 4 prima. Kirana -1 se è lei a rischiare per Sandokan (scelta C). |
 
-### Cosa il giocatore deve portarsi via
+### What the player should take away
 1. Brooke ha carisma, ragioni, un difetto di cui è consapevole, e lascia andare Sandokan per un motivo che non è solo calcolo.
 2. Marianna capisce più di quanto dica, e ha già deciso di non dirlo.
 3. Il registro di cui parla Pell esiste, è sigillato e importa a qualcuno: più avanti il giocatore capirà cosa contiene.
 4. Una goletta, *Halcyon*, ha un nome. Potrebbe essere quella vista nel prologo, o no.
 5. La moneta di Sarawak è un oggetto che Sandokan conserverà.
 
-### Fili aperti per i capitoli successivi
+### Open threads for later chapters
 - Il registro del faro (sigillato, con l'etichetta "Inchiesta *Meridian*"), che Brooke rifiuta di distruggere. Cap. 6, 8, 10, 12.
 - La goletta *Halcyon* e il noleggio riservato di Pell (se il giocatore ha scelto B nello studio). Cap. 8, 13.
 - Il foglietto di Marianna, e la corrispondenza attraverso Kirana. Cap. 6 (le lettere), 10.

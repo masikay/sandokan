@@ -1,4 +1,4 @@
-# CAPITOLO 5: SEGRETI
+# CHAPTER 5: SECRETS
 
 Personaggi giocabili: **Sandokan** (scene 1, 2 e 6), **Yanez** (scene 3, 4 e 5). Modo di gioco: consiglio, dialogo a pressione, bugia sostenuta. Durata prevista: circa 40 minuti.
 
@@ -10,16 +10,18 @@ Nota di struttura: è il primo capitolo dell'atto II e il primo in cui il giocat
 
 Il capitolo parte da come il giocatore ha chiuso il capitolo 4. Lo script è scritto per **Pulau Nyiur bruciato** (scelta A del capitolo 4). Le altre versioni sono marcate:
 - **[VARIANTE, pista falsa]**: il villaggio bruciato è Kampung Batu Layar, innocente (il giocatore ha scelto B nella scena 4 del capitolo 2).
-- **[VARIANTE, Harcourt ha rifiutato]**: la *Vigilant* se n'è andata senza sparare (scelta B del capitolo 4).
-- **[VARIANTE, via di mezzo]**: il villaggio è sopravvissuto, ma bloccato e affamato (scelta C del capitolo 4). Si gioca come lo script, con i feriti al posto dei morti.
+- **[VARIANTE, Harcourt ha rifiutato]**: Harcourt ha detto no e la *Vigilant* non ha sparato, ma un altro capitano, Beaumont, ha eseguito l'ordine (scelta B del capitolo 4). Il villaggio brucia lo stesso, e Tamar lo racconta.
+- **[VARIANTE, via di mezzo]**: il villaggio non è bruciato, ma ha le barche rotte e le reti incenerite (scelta C del capitolo 4). Tamar e Sidik non muoiono per il fuoco: uno per febbre, l'altro per fame.
 
-Formato: sceneggiatura. **[SCELTA]** indica un punto in cui il giocatore decide.
+I marcatori `<!-- @if ... -->` nel testo sono direttive per il convertitore (vedi `story/formato_dati.md`): non si vedono quando il testo è letto.
+
+Formato: sceneggiatura. **[CHOICE]** indica un punto in cui il giocatore decide.
 
 Cronologia: sono passati dieci giorni dalla notte del *Meridian*. Il convoglio di riso rubato nel calendario del capitolo 3 parte tra cinque giorni. Yanez ha promesso di tornare in dieci.
 
 ---
 
-## SCENA 1: IL MOLO
+## SCENE 1: THE PIER
 
 **ESTERNO. MOLO DI MOMPRACEM. GIORNO.**
 
@@ -27,8 +29,9 @@ Cronologia: sono passati dieci giorni dalla notte del *Meridian*. Il convoglio d
 
 *SANDOKAN è fermo sul molo, con le braccia lungo i fianchi. Accanto a lui GIRO-BATOL, MAK TIJAH con le mani già sporche di unguento, KIRANA un passo indietro, come sempre. In fondo, RAMBAI, e dietro di lui una dozzina di Falchi che non hanno ricevuto l'ordine di venire.*
 
-*Il giocatore ha controllo libero. Può avvicinarsi alle barche, parlare con i sopravvissuti, con Mak Tijah, con Giro-Batol, con Rambai. Nessuna conversazione è obbligatoria, ma una sola porta alla scena successiva: parlare con TAMAR.*
+*Il giocatore ha controllo libero. Può avvicinarsi alle barche, parlare con i sopravvissuti, con Mak Tijah, con Giro-Batol, con Rambai. Nessuna conversazione è obbligatoria, ma una sola porta alla scena successiva: parlare con l'unico superstite che ha visto tutto.*
 
+<!-- @if C2_LEAD != B -->
 *Sul fondo della terza barca, steso su una stuoia, c'è un giovane con metà del viso fasciata. Respira a fatica. Mak Tijah si china su di lui.*
 
 **MAK TIJAH**
@@ -46,6 +49,23 @@ Zitto. Respira.
 **TAMAR**
 Sapevano la casa. Sapevano quale. Non hanno cercato in nessun'altra. Sono entrati dal lato del mare, dove c'era la nostra stuoia. Non hanno chiesto niente a nessuno, capitano. Non c'era niente da chiedere.
 
+<!-- @if C4_CHOICE == B -->
+**TAMAR**
+Il primo capitano non voleva. Ha detto di no, davanti a tutti. Lo hanno portato via dalla nave, e ne è venuto un altro. Quello ha acceso tutto.
+
+**SANDOKAN**
+Un inglese che dice di no.
+
+**KIRANA**
+Ti spaventa più di uno che dice di sì.
+
+**SANDOKAN**
+Sì. E a Pulau Nyiur sapevano comunque che eravamo lì.
+<!-- @elif C4_CHOICE == C -->
+**TAMAR**
+Non hanno bruciato le case. Hanno rotto le barche e bruciato le reti. Sidik aveva la febbre: senza una barca per portarlo via, è morto il terzo giorno.
+<!-- @end_if -->
+
 *Sandokan resta immobile. Dietro di lui, nessuno parla.*
 
 **SANDOKAN**
@@ -58,7 +78,7 @@ Voi. Il signor Yanez. Giro-Batol, che ci ha portati. Kirana, che ci ha mandato i
 *Giro-Batol ha un movimento minimo: abbassa lo sguardo verso l'acqua. Un secondo dopo lo rialza. Nessuno, tranne il giocatore, se ne accorge.*
 
 *Kirana non si muove. Ha ascoltato ogni parola, e ha fatto il suo conto.*
-
+<!-- @else -->
 **[VARIANTE, pista falsa]** *Non c'è nessun ferito della flotta. Nella terza barca c'è una vecchia seduta a prua, con un bambino addormentato in grembo e una pentola di rame annerita tra i piedi. Si chiama NENEK SARI, e viene da Kampung Batu Layar, in Celebes.*
 
 **NENEK SARI**
@@ -73,18 +93,7 @@ Allora ditemi cosa avevamo fatto. Gli inglesi hanno detto che il nome era il vos
 
 *Sandokan non risponde. Non ci sono parole che reggano a quella domanda.*
 
-**[VARIANTE, Harcourt ha rifiutato]** *Non c'è nessuna barca di superstiti. C'è un pescatore bugis, mandato da Kirana, che porta una notizia. La* Vigilant *è arrivata davanti a Pulau Nyiur e se n'è andata senza sparare. Il capitano è stato sollevato dal comando dal Commodoro. Il pescatore dice che, prima di partire, ha guardato il villaggio per un tempo che a nessuno è sembrato breve.*
-
-**SANDOKAN**
-Un inglese che non spara.
-
-**KIRANA**
-Ti spaventa più di uno che spara.
-
-**SANDOKAN**
-Sì. E a Pulau Nyiur sapevano comunque che eravamo lì.
-
-*Il resto della scena, e tutta la scena 2, si giocano uguali.*
+<!-- @end_if -->
 
 *Sandokan si rialza. Guarda il molo, le facce, le stuoie. Poi a bassa voce, a nessuno:*
 
@@ -93,11 +102,11 @@ Qualcuno ha parlato.
 
 *Dietro di lui, Rambai ha già aperto la bocca.*
 
-**DISSOLVENZA.**
+**FADE.**
 
 ---
 
-## SCENA 2: IL CONSIGLIO DEI FALCHI
+## SCENE 2: THE HAWKS' COUNCIL
 
 **INTERNO. CAPANNA DEL CONSIGLIO. SERA.**
 
@@ -128,14 +137,15 @@ Daeng Pawe mi ha portato fuori da un'isola in fiamme quando avevo otto anni. Se 
 
 *Silenzio. Tutti guardano Sandokan. È l'unico che può spezzare quella stanza.*
 
-**[SCELTA, come rispondere al Consiglio]**
+**[CHOICE, come rispondere al Consiglio]**
 - **A. Assaltare il convoglio.** "Rambai ha ragione sul riso. Tra cinque giorni." Il calendario di Labuan serve a questo. I Falchi sono in piedi, le famiglie si guardano.
 - **B. Rinunciare e cercare la talpa.** "Nessun colpo finché non so chi ha parlato." Rambai stringe i pugni, ma resta seduto.
 - **C. Rimandare la decisione.** "Parlo prima con Yanez. Torna stasera." Nessuno è contento. Tutti si fidano di lui abbastanza da aspettare.
 
 *(La scelta incide sulle fazioni di Mompracem e sul seguito, vedi le note a fine capitolo.)*
 
-**CASO A.**
+<!-- @if C5_COUNCIL == A -->
+**CASE A.**
 
 **RAMBAI**
 (per la prima volta con il rispetto di prima)
@@ -147,7 +157,8 @@ Sandokan. Avremo il riso, e i morti che il riso costa.
 **SANDOKAN**
 Lo so.
 
-**CASO B.**
+<!-- @elif C5_COUNCIL == B -->
+**CASE B.**
 
 **RAMBAI**
 E quanti altri devono arrivare in barca prima che tu ti decida?
@@ -155,13 +166,15 @@ E quanti altri devono arrivare in barca prima che tu ti decida?
 **SANDOKAN**
 Uno solo, se trovo chi ha parlato.
 
-**CASO C.**
+<!-- @elif C5_COUNCIL == C -->
+**CASE C.**
 
 **RAMBAI**
 (con un mezzo sorriso, amaro)
 Aspetti Yanez. Come sempre.
 
 *Sandokan non risponde. Non c'è niente da difendere in quella frase.*
+<!-- @end_if -->
 
 *Il consiglio si scioglie. Kirana è l'ultima a uscire. Si ferma sulla soglia, senza voltarsi.*
 
@@ -180,13 +193,13 @@ Perché è meglio che tu lo senta da me.
 (piano)
 Eccolo.
 
-**[CAMBIO DI PERSONAGGIO: da qui si gioca Yanez.]**
+**[CHARACTER SWITCH: from here on you play Yanez.]**
 
-**DISSOLVENZA.**
+**FADE.**
 
 ---
 
-## SCENA 3: IL RITORNO
+## SCENE 3: THE RETURN
 
 **ESTERNO. MOLO DI MOMPRACEM. SERA.**
 
@@ -216,7 +229,7 @@ Tamar è vivo. Ha chiesto di te. Non so perché.
 
 *Camminando verso la capanna delle carte, Yanez apre il taccuino. Il giocatore ha accesso alle sue annotazioni: quello che sa, e quello che non sa.*
 
-**[TACCUINO DI YANEZ]**
+**[YANEZ'S NOTEBOOK]**
 *Il giocatore vede cinque righe, che aggiornerà durante la scena 4.*
 1. **Hale è Harcourt.** (Solo Yanez lo sa.)
 2. **La rotta è stata venduta.** Yanez sa a chi. Non l'ha ancora detto a nessuno.
@@ -228,11 +241,11 @@ Tamar è vivo. Ha chiesto di te. Non so perché.
 
 *Yanez si ferma davanti alla porta. Si aggiusta il colletto. Entra.*
 
-**DISSOLVENZA.**
+**FADE.**
 
 ---
 
-## SCENA 4: LA CAPANNA DELLE CARTE
+## SCENE 4: THE CHART HUT
 
 **INTERNO. CAPANNA DELLE CARTE. NOTTE.**
 
@@ -246,8 +259,16 @@ Dieci giorni, come promesso. Sono un uomo di parola.
 
 *Sandokan non sorride.*
 
+<!-- @if C2_LEAD == B -->
+**SANDOKAN**
+Hanno bruciato Kampung Batu Layar. Una vecchia mi ha chiesto cosa avevano fatto. Ti hanno già detto.
+<!-- @elif C4_CHOICE == C -->
+**SANDOKAN**
+Sidik è morto di febbre senza una barca per portarlo via, e Tamar ha le mani spaccate dalla fame. Ti hanno già detto.
+<!-- @else -->
 **SANDOKAN**
 Sidik è morto a Pulau Nyiur, e Tamar ha mezza faccia bruciata. Ti hanno già detto.
+<!-- @end_if -->
 
 **YANEZ**
 Giro-Batol mi ha accennato qualcosa sul molo.
@@ -257,47 +278,51 @@ Siediti.
 
 *Yanez si siede. Il giocatore vede apparire il "FILO" a lato dello schermo: una linea sottile, tesa tra le sue mani. Ogni risposta la rafforza, la allenta o la tende troppo.*
 
-*[Meccanica: il Filo non è un numero. Il giocatore lo percepisce dalle reazioni di Sandokan. Ogni risposta ha tre esiti possibili: **tiene**, **si incrina**, **cede**. Il totale determina come finisce la scena.]*
+*[Mechanics: il Filo non è un numero. Il giocatore lo percepisce dalle reazioni di Sandokan. Ogni risposta ha tre esiti possibili: **tiene**, **si incrina**, **cede**. Il totale determina come finisce la scena.]*
 
-### Prima domanda
+### First question
 
 **SANDOKAN**
 Cosa hai fatto a Singapore?
 
-**[SCELTA, come rispondere]**
+**[CHOICE, come rispondere]**
 - **A. Il lavoro, solo il lavoro.** "Il capo scrivano ha cambiato il manifesto per ordine di qualcuno sopra di lui. Pell sapeva del carico. Non sono riuscito a vedere altro." Vero, e sufficiente a farlo parlare di altro.
 - **B. Ammettere l'inglese, senza il nome.** "Ho conosciuto un vedovo, un funzionario in pensione, curioso. Mi ha chiesto di te." Una mezza verità, che si può smentire con una descrizione.
 - **C. Dire che Singapore era chiusa.** "Non ho trovato niente. Sono tornato prima, per non perdere tempo." Una bugia secca, e Sandokan non ha mai creduto nelle bugie secche.
 
-*Esito:*
+*Outcome:*
 - **A: il Filo tiene.** Sandokan annuisce, annota.
 - **B: il Filo si incrina.** Sandokan chiede il nome. Yanez risponde "Hale". Sandokan lo ripete, lento. Kirana avrà una descrizione entro una settimana, e ci arriverà.
 - **C: il Filo cede.** Sandokan: "Dieci giorni per niente?" Yanez ride, e quella risata non gli riesce.
 
-### Seconda domanda
+### Second question
 
+<!-- @if C2_LEAD == B -->
+**SANDOKAN**
+Chi ha detto agli inglesi di Celebes?
+<!-- @else -->
 **SANDOKAN**
 Chi sapeva di Pulau Nyiur?
-
-*(In **[VARIANTE, pista falsa]** la domanda diventa: "Chi ha detto agli inglesi di Celebes?")*
+<!-- @end_if -->
 
 *Yanez non risponde subito. Sulla parete, il giocatore vede l'ombra della mano di Sandokan sulla mappa, ferma sul punto dove un'isola brucia.*
 
-**[SCELTA, come rispondere]**
+**[CHOICE, come rispondere]**
 - **A. Indicare Daeng Pawe.** "Il pilota di Kirana. Era sulla banchina. Era l'unico dei bugis a sapere." Un nome già pronto, già mormorato nel consiglio. Costa meno di qualunque altra cosa. Un uomo innocente ne pagherà il prezzo.
 - **B. Dividere la colpa.** "Non lo so, e non lo sai nemmeno tu. Abbiamo parlato tutti di troppo, in questi anni. Qualcuno di noi, qualche volta." Una frase che sembra onesta e non nomina nessuno.
 - **C. Fare una battuta.** "Se ci penso bene, la colpa è del cuoco: sa sempre dove siamo." Il tono che ha salvato Yanez per vent'anni. Stasera, Sandokan non ride.
+- **D. Confessare il depistaggio.** "Ho dato io il nome di Celebes a un inglese che mi faceva domande. Volevo tenerlo lontano da qui." Silenzio. "Non sapevo che avrebbero scelto quel villaggio. Non sapevo nemmeno che fosse un villaggio." Sandokan non si muove. Il Filo cede del tutto, ma è l'unica risposta vera della scena. Cambia ciò che Sandokan saprà di Yanez, e la voce D9 (vedi sotto). <!-- if C2_LEAD == B -->
 
-*Esito:*
+*Outcome:*
 - **A: il Filo tiene.** Sandokan non commenta, ma guarda a lungo la porta. D17 si apre (vedi sotto).
-- **B: il Filo tiene** se la domanda è su Pulau Nyiur, **si incrina** se è su Batu Layar (Sandokan: "Un nome di Celebes non si dice per sbaglio. Lo si sceglie.").
+- **B: il Filo tiene.** Sandokan non commenta.
+<!-- @if C5_Q2 == B and C2_LEAD == B -->
+*Sandokan, dopo un momento:* "Un nome di Celebes non si dice per sbaglio. Lo si sceglie."
+<!-- @end_if -->
 - **C: il Filo cede.** "Non farlo," dice Sandokan. "Non con me, stasera." Yanez abbassa gli occhi per la prima volta in anni.
+- **D: il Filo cede del tutto.** Sandokan non si muove. Il silenzio dura più di quanto Yanez avesse previsto. <!-- if C2_LEAD == B -->
 
-**[VARIANTE, pista falsa, scelta aggiuntiva solo qui]**
-*Se il giocatore ha scelto B nel capitolo 2, Yanez può aggiungere una quarta risposta:*
-- **D. Confessare il depistaggio.** "Ho dato io il nome di Celebes a un inglese che mi faceva domande. Volevo tenerlo lontano da qui." Silenzio. "Non sapevo che avrebbero scelto quel villaggio. Non sapevo nemmeno che fosse un villaggio." Sandokan non si muove. Il Filo cede del tutto, ma è l'unica risposta vera della scena. Cambia ciò che Sandokan saprà di Yanez, e la voce D9 (vedi sotto).
-
-### Terza domanda
+### Third question
 
 *Sandokan si alza. Cammina fino alla finestra. Non guarda Yanez.*
 
@@ -306,33 +331,37 @@ Mi hai mai mentito?
 
 *Il giocatore capisce che questa non è una domanda sul villaggio. È la domanda che Sandokan non ha mai fatto, e che sta facendo adesso perché non può più non farla.*
 
-**[SCELTA, ultima risposta]**
+**[CHOICE, ultima risposta]**
 - **A. "No."** Una bugia piena, detta guardandolo. Se verrà scoperta, peserà di più.
 - **B. "Non su ciò che riguarda Mompracem."** Tecnicamente discutibile, ma pronunciata con tutta la sincerità che Yanez ha.
 - **C. "Chiedimelo domani."** Una promessa, non una risposta. Sandokan può accettarla o no.
 
-*Esito:*
+*Outcome:*
 - **A:** Sandokan si volta. Lo guarda. Poi, lentamente: "Ti credo." Il giocatore sa che non è vero.
 - **B:** Sandokan resta sul silenzio più a lungo del dovuto. "Ho capito." Non aggiunge altro.
 - **C:** Sandokan: "Domani." Una scadenza, non una concessione.
 
-### Chiusura della scena
+### Closing the scene
 
-*Il risultato dipende da quante volte il Filo ha ceduto:*
+*[Mechanics: il risultato dipende da quante volte il Filo ha ceduto.]*
 
-- **Nessun cedimento (0 o 1 incrinature).** Sandokan prende atto e non insiste. Yanez ha mentito bene, e Sandokan ha scelto di non vedere. Il giocatore capisce che non è una vittoria.
-- **Due incrinature, nessun cedimento.** Sandokan fa un'ultima domanda a bassa voce: "Se me lo dicessi adesso, cambierebbe qualcosa?" Yanez ha un secondo per dire la verità. Se non la dice, non c'è altra possibilità in questo capitolo.
-- **Almeno un cedimento.** Sandokan sa che Yanez nasconde qualcosa, e non sa cosa.
+<!-- @if THREAD_BROKEN >= 1 -->
+*Sandokan sa che Yanez nasconde qualcosa, e non sa cosa.*
+<!-- @elif THREAD_CRACKED >= 2 -->
+*Sandokan fa un'ultima domanda a bassa voce: "Se me lo dicessi adesso, cambierebbe qualcosa?" Yanez ha un secondo per dire la verità. Se non la dice, non c'è altra possibilità in questo capitolo.*
+<!-- @else -->
+*Sandokan prende atto e non insiste. Yanez ha mentito bene, e Sandokan ha scelto di non vedere. Il giocatore capisce che non è una vittoria.*
+<!-- @end_if -->
 
 *In ogni caso, prima di uscire, Sandokan gli dice: "Io vado con Kirana a Sulawesi. Tu tieni l'isola." Dopo un cedimento è anche una prova; negli altri casi è un segno di fiducia che Yanez non merita, e lo sa.*
 
 *Sandokan esce. Yanez resta solo nella capanna. Sul tavolo è rimasta una pentola di rame annerita.*
 
-**DISSOLVENZA.**
+**FADE.**
 
 ---
 
-## SCENA 5: LA BANCHINA
+## SCENE 5: THE QUAY
 
 **ESTERNO. MOLO. NOTTE.**
 
@@ -374,19 +403,19 @@ Di nessuno. Buona notte.
 
 *Lo guarda. Poi lo richiude, senza dire niente a nessuno.*
 
-**[TACCUINO DI YANEZ, aggiornamento]**
+**[YANEZ'S NOTEBOOK, update]**
 *La riga 5 si completa con una nuova annotazione, in grafia di Yanez:*
 *"Il vero informatore è ancora sconosciuto. Forse non voleva fare del male."*
 
 *Il giocatore non vede chi è. Il giocatore ha visto Giro-Batol abbassare gli occhi nella scena 1.*
 
-**[CAMBIO DI PERSONAGGIO: si torna a Sandokan.]**
+**[CHARACTER SWITCH: back to Sandokan.]**
 
-**DISSOLVENZA.**
+**FADE.**
 
 ---
 
-## SCENA 6: IL PONTE DELLE LANTERNE
+## SCENE 6: THE DECK OF THE LANTERNS
 
 **ESTERNO. PONTE DEL PRAU. ALBA.**
 
@@ -439,29 +468,30 @@ Qualcosa che riguarda tuo padre.
 
 *Sandokan alza gli occhi. Per la prima volta, è lui a non avere una risposta pronta.*
 
-**[VARIANTE, scelta A al consiglio (assalto al convoglio)]**
+<!-- @if C5_COUNCIL == A -->
 *Sul molo, mentre il* prau *si allontana, Rambai prepara le barche. Il convoglio parte tra quattro giorni. La flotta uscirà senza Sandokan.*
 
-**[VARIANTE, scelta B (talpa)]**
+<!-- @elif C5_COUNCIL == B -->
 *Sul molo, Giro-Batol ha l'ordine di sorvegliare chi parte e chi arriva. Daeng Pawe, seduto sul bordo di una barca, rammenda una rete senza guardare nessuno.*
 
-**[VARIANTE, scelta C (attesa)]**
+<!-- @elif C5_COUNCIL == C -->
 *Sul molo, i Falchi guardano la barca che parte. Nessuno ha ricevuto un ordine. Si sente.*
+<!-- @end_if -->
 
 *Il* prau *prende il largo. Sul molo, un ragazzo di Giro-Batol sale su una piccola barca bugis, con un messaggio sigillato "per la famiglia a Sulawesi". Sandokan lo ha autorizzato la sera prima, senza leggerlo.*
 
-**FINE DEL CAPITOLO 5.**
+**END OF CHAPTER 5.**
 
 ---
 
-## NOTE DI GIOCO
+## GAME NOTES
 
-### Meccaniche
+### Mechanics
 - **Il consiglio** (scena 2) torna alle fazioni di Mompracem introdotte nel capitolo 1. Questa volta la decisione non distribuisce risorse, ma tempo: assalto, attesa, ricerca.
 - **Il Filo** (scena 4) è la prima meccanica di inganno giocata dal lato di chi mente. Il giocatore non vede un punteggio, ma legge le reazioni di Sandokan e capisce da solo quando sta perdendo la presa.
 - **Il Taccuino** (scena 3 e 5) raccoglie ciò che Yanez sa. Il giocatore, che ha visto Giro-Batol abbassare lo sguardo, sa più di quanto Yanez annoti. Serve a creare ironia drammatica: il giocatore vede che Yanez non vede.
 
-### Registro dei Debiti: cosa si apre o cambia qui
+### Debt Ledger: what opens or changes here
 | Voce | Come cambia | Peso |
 |------|-------------|------|
 | **D1, Yanez deve a Sandokan la verità sulla rotta venduta** | Resta aperta. Se Yanez risponde "No" alla terza domanda (A), il peso sale di 1 (massimo 3): una bugia detta in faccia pesa più di un silenzio. | 1, o 2 con la bugia diretta |
@@ -469,14 +499,14 @@ Qualcosa che riguarda tuo padre.
 | **D17, Yanez deve a Daeng Pawe e a Kirana l'accusa falsa** (nuova) | Si apre se Yanez indica Daeng Pawe (seconda domanda, A). Si paga ripulendone il nome prima del capitolo 15. Si rompe se Rambai agisce contro Daeng nel capitolo 10. | 2 |
 | **D15, Sandokan deve a Giro-Batol la salvezza della sua famiglia** | Invariata. Il messaggio sigillato della scena 6 è un seme per il capitolo 15, non una voce nuova. | 2 |
 
-### Rapporti (fiducia personale, separata dai debiti)
+### Relations (personal trust, separate from debts)
 | Scelta | Effetto |
 |--------|---------|
 | **Kirana, se Yanez indica Daeng Pawe** | Kirana -1 al capitolo 7, quando lo scopre (Kirana ha già detto a Sandokan che era l'unico nome possibile: sarà lei a ricordarglielo). |
 | **Kirana, se Sandokan sceglie B al consiglio (cercare la talpa)** | Kirana +1: ha chiesto una prova, e l'ha ottenuta. |
 | **Mak Tijah, se Sandokan sceglie A al consiglio (assalto)** | Mak Tijah -1: il riso costa vite, e lo dirà nel capitolo 10. |
 
-### Umori di Mompracem
+### Moods of Mompracem
 | Scelta al consiglio | Famiglie | Falchi | Bugis | Flotta |
 |---------------------|----------|--------|-------|--------|
 | **A. Assalto** | 0 (riceveranno il riso, ma temono) | +1 | -1 | +1 |
@@ -485,18 +515,18 @@ Qualcosa che riguarda tuo padre.
 
 *Con A, il convoglio sarà assaltato fuori scena durante il capitolo 7. Pell saprà che il calendario è uscito dallo studio di Brooke, e lo userà nel capitolo 11.*
 
-### Cosa il giocatore deve portarsi via
+### What the player should take away
 1. Yanez mente bene, e ogni bugia ha un costo che non paga subito.
 2. Sandokan non è cieco: ha scelto di non vedere. È un'altra forma di scelta.
 3. Il tradimento di Giro-Batol non ha un volto di cattiveria. Ha un volto di paura, e la cosa più inquietante è che il giocatore lo capisce.
 4. Daeng Pawe è innocente, o almeno non è lui. L'accusa falsa è uno dei debiti più concreti del gioco.
 5. Sandokan e Yanez sono arrivati a un punto in cui non possono più dirsi quello che pensano, e nessuno dei due sa come tornare indietro.
 
-### Fili aperti per i capitoli successivi
+### Open threads for later chapters
 - Il messaggio sigillato "per la famiglia a Sulawesi" (cap. 15).
 - Daeng Pawe e l'accusa di Yanez (cap. 7, 10, 15).
 - La frase di Giro-Batol: "Non l'ha fatto per male" (cap. 15).
 - "Qualcosa che riguarda tuo padre" (cap. 7).
 - Il convoglio di riso, se assaltato (cap. 7, 11).
-- La scadenza "Domani" (se scelta, ricomparirà nel capitolo 8, nella cabina, quando Sandokan avrà il tempo di chiedere).
+- La scadenza "Domani" (se scelta, ricomparirà nel capitolo 9, sul prau, quando Sandokan chiede "come fai a saperlo?").
 - Il nome "Hale" (se detto, Kirana avrà una descrizione entro il capitolo 7; collegamento con Harcourt nel capitolo 8).

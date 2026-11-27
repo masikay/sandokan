@@ -1,4 +1,4 @@
-# CAPITOLO 4: IL VILLAGGIO
+# CHAPTER 4: THE VILLAGE
 
 Personaggio giocabile: **Edmund Harcourt**. Modo di gioco: comando navale, interrogatorio, decisione sotto ordine. Durata prevista: circa 35 minuti.
 
@@ -13,11 +13,11 @@ Il villaggio ha due versioni, scelte da ciò che il giocatore ha fatto nel capit
 
 Lo script è scritto per Pulau Nyiur. Le differenze per l'altra versione sono marcate **[VARIANTE]**.
 
-Formato: sceneggiatura. **[SCELTA]** indica un punto in cui il giocatore decide.
+Formato: sceneggiatura. **[CHOICE]** indica un punto in cui il giocatore decide.
 
 ---
 
-## SCENA 1: IL PONTE DELLA *VIGILANT*
+## SCENE 1: THE DECK OF THE *VIGILANT*
 
 **ESTERNO. PONTE DELLA HMS *VIGILANT*, MARE DI SULU. ALBA.**
 
@@ -46,7 +46,7 @@ Nessuno dorme. Alcuni sono più bravi a fingerlo.
 
 ---
 
-## SCENA 2: LA CABINA DEL COMMODORO
+## SCENE 2: THE COMMODORE'S CABIN
 
 **INTERNO. CABINA DEL COMMODORO, HMS *VIGILANT*. POCO DOPO.**
 
@@ -106,7 +106,7 @@ Edmund. Ci sono cose che si decidono più in alto di noi due.
 
 *Harcourt registra la risposta come registra tutto, senza farlo vedere. Da quel momento, ogni volta che Hallam parla, ascolta anche ciò che non dice.*
 
-**[SCELTA, come reagire]**
+**[CHOICE, come reagire]**
 - **A. Difendere la fonte.** "È un uomo onesto." Hallam annota, e il peso della decisione ricade sulle spalle di Harcourt.
 - **B. Mettere in dubbio l'ordine.** "Se la fonte è dubbia, aspettiamo." Hallam diventa freddo. Harcourt ha mostrato debolezza.
 - **C. Tacere.** Hallam interpreta il silenzio come un consenso.
@@ -126,7 +126,7 @@ Bravo. Nessuno vi chiede di essere contento.
 
 ---
 
-## SCENA 3: LA SPIAGGIA
+## SCENE 3: THE BEACH
 
 **ESTERNO. PULAU NYIUR, SPIAGGIA. MATTINA.**
 
@@ -150,7 +150,7 @@ No, signore. È la sola che ha.
 
 *Harcourt guarda il villaggio. Una donna chiude una porta. Un cane abbaia. Due ragazzi, in fondo, sono scomparsi.*
 
-**[SCELTA, come interrogare]**
+**[CHOICE, come interrogare]**
 - **A. Chiedere di ispezionare le capanne.** Metodico. Più lento. I marinai rovistano. Qualcuno rompe una pentola.
 - **B. Chiedere a Pak Dollah di consegnare i nomi.** Il vecchio rifiuta, con una calma che fa male.
 - **C. Parlare a Ismail da solo, lontano da tutti.** Per capire cosa pensa il suo interprete.
@@ -192,7 +192,7 @@ Se ve lo dico, brucerete il villaggio. Se non ve lo dico, lo brucerete lo stesso
 
 ---
 
-## SCENA 4: LA DECISIONE
+## SCENE 4: THE DECISION
 
 **ESTERNO. PULAU NYIUR, SPIAGGIA. POCO DOPO.**
 
@@ -203,7 +203,7 @@ Signore. Il Commodoro attende.
 
 *Harcourt guarda l'orizzonte, dove la Vigilant tiene i cannoni puntati sul villaggio. Vede le donne. Vede i bambini. Vede Pak Dollah, immobile, che guarda lui e non il mare, e per la prima volta in tutta la mattina Harcourt si sente guardato da qualcuno che capisce esattamente che tipo di uomo è.*
 
-**[SCELTA, il cuore del capitolo]**
+**[CHOICE, il cuore del capitolo]**
 - **A. Obbedire.** Ordinare il bombardamento e l'incendio, dopo aver dato ai civili il tempo di allontanarsi. Il Commodoro approva.
 - **B. Rifiutare.** Dichiarare che non ci sono prove sufficienti, e che non eseguirà l'ordine. Sarà sollevato dal comando.
 - **C. Una via di mezzo.** Bruciare le barche e le reti, non le case. Lasciare il villaggio in piedi, ma senza modo di vivere.
@@ -212,7 +212,7 @@ Signore. Il Commodoro attende.
 
 ---
 
-## SCENA 5: TANJUNG LANANG (RICORDO)
+## SCENE 5: TANJUNG LANANG (MEMORY)
 
 **ESTERNO. COSTA DI TANJUNG LANANG, BORNEO. 1828. ALBA.**
 
@@ -242,9 +242,9 @@ Sono ribelli, tenente. Eseguite.
 
 ---
 
-## SCENA 6: LE CONSEGUENZE
+## SCENE 6: THE CONSEQUENCES
 
-### SE SCELTA A: OBBEDIRE
+### IF CHOICE A: OBEY
 
 **ESTERNO. PULAU NYIUR. GIORNO.**
 
@@ -268,7 +268,7 @@ Ha detto: "Voi avete fatto bene il vostro lavoro. Io ho fatto male il mio. Ho av
 
 **[VARIANTE, pista falsa]** *Il villaggio di Kampung Batu Layar brucia. Dopo, mentre i marinai ispezionano le rovine, non trovano armi, non trovano feriti, non trovano nulla. Reeve, bianco in viso, porta a Harcourt una pentola di rame, annerita dal fuoco, con dentro del riso. "Signore... forse ci siamo sbagliati." Harcourt non risponde. Ha già capito, prima ancora che lo dicano.*
 
-### SE SCELTA B: RIFIUTARE
+### IF CHOICE B: REFUSE
 
 **ESTERNO. PULAU NYIUR. GIORNO.**
 
@@ -308,7 +308,7 @@ Nessuno. Ma a volte un uomo ha bisogno di essersi rifiutato, anche se non cambia
 
 *Un'ora dopo, Harcourt, su una barca che non è più sua, guarda il fumo salire dall'isola. Tiene in mano l'orologio, fermo. Per la prima volta lo carica. Poi lo ferma di nuovo, sulle due e quaranta.*
 
-### SE SCELTA C: LA VIA DI MEZZO
+### IF CHOICE C: THE MIDDLE WAY
 
 **ESTERNO. PULAU NYIUR. GIORNO.**
 
@@ -341,7 +341,7 @@ Lo so, signor Ismail.
 
 ---
 
-## SCENA 7: LA LETTERA
+## SCENE 7: THE LETTER
 
 **INTERNO. CABINA DI HARCOURT, HMS *VIGILANT*. NOTTE.**
 
@@ -373,33 +373,33 @@ Lo so, signor Ismail.
 
 *Spegne la lampada.*
 
-**DISSOLVENZA IN NERO.**
+**FADE TO BLACK.**
 
-**FINE DEL CAPITOLO 4.**
+**END OF CHAPTER 4.**
 
 ---
 
-## NOTE DI GIOCO
+## GAME NOTES
 
-### Meccaniche
+### Mechanics
 - **Comando**: in questo capitolo il giocatore non combatte. Dà ordini, ascolta, decide. È il primo contatto con il modo di giocare di Harcourt, che sarà diverso da quello di Sandokan (azione) e di Yanez (dialogo).
 - **Interrogatorio**: Ismail è la chiave. Il giocatore può fidarsi di lui o no. Se lo tratta da pari, ottiene la verità. Se lo tratta da strumento, ottiene solo risposte tecniche.
 - **Il ricordo**: non è giocabile, è una scena che si attiva sempre, qualunque scelta si faccia. Il bambino con il panno rosso è Sandokan a dodici anni, e verrà ricollegato nel capitolo 8.
 
-### Cosa cambia nel resto del gioco
+### What changes in the rest of the game
 | Scelta | Effetto narrativo | Effetto sul Registro dei Debiti |
 |--------|-------------------|--------------------------------|
 | **A. Obbedire** | Harcourt mantiene il comando e il rispetto del Commodoro. Il villaggio brucia (se era innocente, ancora peggio). | **D8**, Harcourt deve a Pulau Nyiur (colpa, peso 2). Se il villaggio era innocente, **D9** (Yanez deve a Kampung Batu Layar, aperta nel capitolo 2) esplode e diventa visibile, peso 3. **D5** (Harcourt deve a Sandokan per Tanjung Lanang) si apre in silenzio. |
 | **B. Rifiutare** | Perde il comando principale, ma Hallam gli lascia una nave minore. Il suo sguardo diventa più duro, meno disciplinato. | Nessuna voce D8. Rapporti: Hallam +2 (la nave minore è un favore, non un debito). **D9** resta nascosta. **D5** si apre in silenzio. |
 | **C. Via di mezzo** | Mantiene il comando, ma il villaggio muore di fame. Alcuni dei suoi ragazzi si uniscono a Mompracem. | **D8**, Harcourt deve a Pulau Nyiur (peso 1). **D5** si apre in silenzio. Nel capitolo 10, a Mompracem, compaiono giovani reclutati che citano Pulau Nyiur come motivo. |
 
-### Cosa il giocatore deve portarsi via
+### What the player should take away
 1. Harcourt non è un burocrate crudele. Ha un'idea di giustizia, la applica con dolore, e la sua ferita è la stessa di Sandokan.
 2. Ismail è un testimone che il giocatore non dimentica: non è un buono né un cattivo, è l'unico che dice ad alta voce quello che gli altri evitano.
 3. Il bambino con il panno rosso è il primo filo che unirà Harcourt e Sandokan.
 4. Ogni scelta ha un costo reale e nessuna ha una risposta giusta.
 
-### Fili aperti per i capitoli successivi
+### Open threads for later chapters
 - L'incisione "Tanjung Lanang, 1828" (cap. 8, la cabina).
 - Il registro del faro, sigillato "per un'inchiesta" di cui nessuno gli ha mai parlato (cap. 6, 8, 10, 12).
 - La lettera di Anne (la gemella del disegno: ricorda "una signora che mi insegnerà a dipingere il mare", cioè Marianna).

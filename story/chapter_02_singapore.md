@@ -1,4 +1,4 @@
-# CAPITOLO 2: SINGAPORE
+# CHAPTER 2: SINGAPORE
 
 Personaggio giocabile: **Yanez**. Modo di gioco: indagine, dialogo, inganno. Durata prevista: circa 40 minuti.
 
@@ -7,11 +7,11 @@ Obiettivo reale: capire se è stato ingannato, o se si è lasciato ingannare.
 
 Nota di struttura: il capitolo si regge su tre partite a scacchi e su una visita notturna. Il giocatore sa fin dall'inizio qualcosa che Yanez non sa: il disegno nel suo cappotto. Il capitolo costruisce l'attesa di quel momento.
 
-Formato: sceneggiatura. **[SCELTA]** indica un punto in cui il giocatore decide. **[INDIZIO]** indica qualcosa che finisce nel taccuino di Yanez.
+Formato: sceneggiatura. **[CHOICE]** indica un punto in cui il giocatore decide. **[CLUE]** indica qualcosa che finisce nel taccuino di Yanez.
 
 ---
 
-## SCENA 1: IL REGISTRO DEL PORTO
+## SCENE 1: THE HARBOR REGISTER
 
 **ESTERNO. MOLO DELLA COMPAGNIA, SINGAPORE. MATTINA.**
 
@@ -42,12 +42,12 @@ Nessuna. Era l'unica cosa che non poteva imbarcare. Il governatore ha dato ordin
 
 *Yanez annuisce. Gli cade l'occhio su una riga cancellata e riscritta, con un inchiostro più recente. Whitlock la copre con la mano.*
 
-**[SCELTA, come ottenere di più]**
+**[CHOICE, come ottenere di più]**
 - **A. Offrire una moneta.** Whitlock prende, e racconta che la riga "è stata corretta a mano da un signore della Compagnia, il giorno prima della partenza".
 - **B. Fargli domande di mestiere.** Più lento, ma Whitlock si fida di più, e dà anche il nome della ditta che ha caricato il "tè": *Pell & Associati*.
 - **C. Fingere di essere un ispettore delle assicurazioni.** Rischioso: se Whitlock controlla, Yanez perde la copertura. Ma ottiene la pagina intera.
 
-**[INDIZIO]** *Il manifesto è stato modificato il giorno prima della partenza. La riga cancellata diceva: "polvere da sparo, 40 barili".*
+**[CLUE]** *Il manifesto è stato modificato il giorno prima della partenza. La riga cancellata diceva: "polvere da sparo, 40 barili".*
 
 *Yanez esce. Sotto la tettoia, si ferma. Non si accende un sigaro, come farebbe di solito. Guarda la pioggia.*
 
@@ -62,7 +62,7 @@ Ti avevano detto zero. O hai voluto sentire zero.
 
 ---
 
-## SCENA 2: IL CAFFÈ DEI CINQUE VENTI
+## SCENE 2: THE CAFÉ OF THE FIVE WINDS
 
 **INTERNO. CAFFÈ DEI CINQUE VENTI, SINGAPORE. POMERIGGIO.**
 
@@ -92,7 +92,7 @@ Bene abbastanza da non fidarmi di chi gioca contro sé stesso.
 
 *Hale quasi sorride. Gira la scacchiera. Sono pronti.*
 
-**[SCELTA, come giocare]**
+**[CHOICE, come giocare]**
 - **A. Giocare per vincere.** Hale rispetta il giocatore, ma si chiude.
 - **B. Perdere apposta, con eleganza.** Hale si accorge, e ne è turbato, ma apre una crepa.
 - **C. Giocare male davvero, facendo l'ingenuo.** Hale si rilassa, e parla di più.
@@ -138,7 +138,7 @@ Il problema è chi li ha messi sulla scacchiera.
 
 *Yanez non risponde. Muove la regina.*
 
-**[INDIZIO]** *Hale non beve alcol. Porta al polso un orologio da donna, fermo sulle due e quaranta: lo ha fermato lui.*
+**[CLUE]** *Hale non beve alcol. Porta al polso un orologio da donna, fermo sulle due e quaranta: lo ha fermato lui.*
 
 **HALE**
 Quell'orologio. Vi chiedete perché lo porto.
@@ -149,7 +149,7 @@ Mi stavo chiedendo se avrei avuto il coraggio di chiederlo.
 **HALE**
 Era di mia moglie. Me lo diede prima di imbarcarsi: diceva che non so mai che ora è quando conta. L'ho fermato io, alle due e quaranta, l'ora che mi ha dato il guardiano del faro di Labuan. Ho chiesto di vedere il suo registro: mi hanno risposto che è agli atti di un'inchiesta, e che l'inchiesta è riservata. Ogni volta che guardo l'orologio è il momento in cui non c'ero.
 
-**[INDIZIO]** *Il registro del faro di Labuan, la notte del* Meridian*, è sigillato "per un'inchiesta riservata".*
+**[CLUE]** *Il registro del faro di Labuan, la notte del* Meridian*, è sigillato "per un'inchiesta riservata".*
 
 *Yanez inghiotte qualcosa. Fa una battuta, di quelle che aveva pronte. Non la dice. Per la prima volta in anni, non sa quale scegliere.*
 
@@ -167,7 +167,7 @@ Dico sempre quello che penso. A volte sono solo più lento degli altri.
 
 ---
 
-## SCENA 3: IL MAGAZZINO DI PELL
+## SCENE 3: PELL'S WAREHOUSE
 
 **INTERNO. MAGAZZINO DELLA COMPAGNIA DEI MARI ORIENTALI. NOTTE.**
 
@@ -215,7 +215,7 @@ Perché c'era un libro contabile, sul *Meridian*, che avrebbe fatto saltare ques
 (piano)
 Li so fare. È il motivo per cui sono qui.
 
-**[SCELTA, come reagire]**
+**[CHOICE, come reagire]**
 - **A. Minacciarlo.** Pell non si scompone, ma ne prende nota. Il suo atteggiamento verso Yanez diventerà più freddo.
 - **B. Chiedere di vedere Tomás, subito.** Pell risponde con una frase ambigua, e il giocatore la riconoscerà più tardi.
 - **C. Dire che è finita, e che non lavorerà più per lui.** Pell non dice niente. Si limita a ricordargli che "ci sono cose che non si lasciano".
@@ -251,13 +251,13 @@ Non è un luogo di cui si parla in un magazzino, signor de Gomera.
 
 *Yanez prende la busta. Il timbro è quello del carcere di Singapore. Non la apre. Per un attimo la tiene in mano come si tiene un oggetto che brucia. Poi la infila nella tasca interna, accanto al foglio piatto.*
 
-**[INDIZIO]** *Una lettera dal carcere di Singapore, intestata a Yanez. Non è aperta.*
+**[CLUE]** *Una lettera dal carcere di Singapore, intestata a Yanez. Non è aperta.*
 
 *Il giocatore può provare ad aprirla. Yanez non lo permette. Il comando mostra solo una frase: "Non adesso."*
 
 ---
 
-## SCENA 4: LA SECONDA PARTITA
+## SCENE 4: THE SECOND GAME
 
 **INTERNO. CAFFÈ DEI CINQUE VENTI. UN GIORNO DOPO. SERA.**
 
@@ -298,7 +298,7 @@ Cerco un uomo. Lo chiamano la Tigre.
 
 *Yanez non muove un muscolo. Ma per il tempo che serve a un respiro, nel locale non c'è nessuno, tranne loro due.*
 
-**[SCELTA, come rispondere]**
+**[CHOICE, come rispondere]**
 - **A. Dire la verità, o quasi: "Lo conosco di fama."** Hale annota, e il suo sospetto non nasce. Yanez controlla la conversazione.
 - **B. Depistarlo con una pista falsa: Celebes, o Sumatra.** Rischia di mandare la flotta di Harcourt lontano da Mompracem. Ma potrebbe anche farla arrivare a un villaggio innocente.
 - **C. Rifiutarsi di parlarne.** Hale insiste, e il sospetto cresce.
@@ -355,7 +355,7 @@ Disegnava. Disegnava continuamente. Non ho mai detto il suo nome a nessuno, da a
 
 ---
 
-## SCENA 5: LA TERZA PARTITA
+## SCENE 5: THE THIRD GAME
 
 **INTERNO. CAFFÈ DEI CINQUE VENTI. DUE GIORNI DOPO. NOTTE.**
 
@@ -394,7 +394,7 @@ Quando è successo, ho pensato: l'ha portato con sé. Che almeno qualcosa si fos
 
 *Lungo silenzio. La pioggia. Il tic di una persiana.*
 
-**[SCELTA, cosa dice Yanez]**
+**[CHOICE, cosa dice Yanez]**
 - **A. "È molto bello."** Una frase vuota. Nessuna verità, nessuna bugia in più. Hale si accorge che è sincera.
 - **B. "Se mai troverete chi l'ha fatto, cosa farete?"** Yanez cerca di capire il costo che lo aspetta. Hale risponde con onestà: "Non lo so. Spero di scoprirlo quando succede."
 - **C. "Vi chiedo perdono."** Hale non capisce, e dà a quella frase il significato di una compassione generosa. È la scelta che pesa di più, e il giocatore lo sa.
@@ -416,7 +416,7 @@ Non ancora.
 
 ---
 
-## SCENA 6: LA PIOGGIA
+## SCENE 6: THE RAIN
 
 **ESTERNO. ESPLANADE, SINGAPORE. NOTTE.**
 
@@ -428,7 +428,7 @@ Non ancora.
 
 *Si ferma. Dall'altra tasca, tira fuori la busta del carcere. La tiene in mano accanto al disegno. Due fogli. Due cose che non vuole aprire. Per un lungo momento, sembra pesare l'una contro l'altra.*
 
-**[SCELTA, come Yanez si giustifica il silenzio]**
+**[CHOICE, come Yanez si giustifica il silenzio]**
 *(non cambia ciò che accade: cambia la voce interiore di Yanez nel resto del gioco. In ogni caso si aprono **D1**, Yanez deve a Sandokan la verità sulla rotta venduta (peso 1), **D4**, Yanez deve a Harcourt la verità sulla Compagnia (peso 2) e **D9**, Yanez deve a Kampung Batu Layar (peso 3, nascosta fino al capitolo 4). La scelta decide con quale motivo Yanez affronta la confessione del capitolo 14: A protezione, B calcolo, C paura.)*
 - **A. "Se lo dico a Sandokan, lo distruggo. È l'unica cosa che lo tiene in piedi."** Il silenzio come protezione.
 - **B. "Se lo dico, perdo la possibilità di finire quello che ho cominciato."** Il silenzio come calcolo.
@@ -442,26 +442,26 @@ Non ancora.
 (a nessuno)
 Bella serata per i debiti.
 
-**DISSOLVENZA IN NERO.**
+**FADE TO BLACK.**
 
-**FINE DEL CAPITOLO 2.**
+**END OF CHAPTER 2.**
 
 ---
 
-## NOTE DI GIOCO
+## GAME NOTES
 
-### Meccaniche
+### Mechanics
 - **Indagine**: il taccuino di Yanez raccoglie indizi. A fine capitolo il giocatore sa: il manifesto è stato cambiato, Pell sapeva della polvere e dell'esistenza di un registro, esiste una lettera non aperta dal carcere.
 - **Scacchi come dialogo**: la scacchiera non va giocata davvero. Ogni mossa è una scelta di tono (aggressivo, prudente, ingenuo) che sblocca battute diverse di Hale. Le "tre partite" corrispondono a tre livelli di fiducia che si accumulano.
 - **Inganno**: Yanez ha una copertura (Ruy de Almeida). Alcune scelte la mettono a rischio (Whitlock, Pell), e il rischio può essere riportato nel cap. 9, quando Yanez dovrà liberare Sandokan dall'interno.
 
-### Cosa il giocatore deve portarsi via
+### What the player should take away
 1. Hale è un uomo che il giocatore può già amare, e che è la vittima del prologo.
 2. Yanez sa e non dice, e la sua esitazione è la crepa che regge tutto il resto.
 3. Pell non è un cattivo da fumetto: ha ragioni, le espone e le difende.
 4. Il disegno ha una gemella. Una è nelle tasche di Yanez, l'altra in quelle di Hale. Più avanti, si scoprirà che la seconda destinataria era Marianna.
 
-### Fili aperti per i capitoli successivi
+### Open threads for later chapters
 - La busta del carcere (si apre al cap. 14).
 - La frase di Pell su Tomás: "Vi avevo promesso la sua libertà. L'ha avuta."
 - La pista falsa data a Hale (se scelta B nella scena 4), che porterà Harcourt dove non dovrebbe.

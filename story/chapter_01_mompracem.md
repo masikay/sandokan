@@ -1,4 +1,4 @@
-# CAPITOLO 1: MOMPRACEM
+# CHAPTER 1: MOMPRACEM
 
 Personaggio giocabile: **Sandokan**. Modo di gioco: esplorazione della base, dialogo, decisioni di comando. Durata prevista: circa 45 minuti.
 
@@ -14,11 +14,11 @@ Il capitolo parte da come il giocatore ha chiuso il prologo (l'ultima scelta, in
 
 Le differenze sono marcate **[VARIANTE]**.
 
-Formato: sceneggiatura. **[SCELTA]** indica un punto in cui il giocatore decide.
+Formato: sceneggiatura. **[CHOICE]** indica un punto in cui il giocatore decide.
 
 ---
 
-## SCENA 1: L'ALBA SULLA ROCCA
+## SCENE 1: DAWN ON THE ROCK
 
 **ESTERNO. ROCCA DI MOMPRACEM. ALBA.**
 
@@ -67,7 +67,7 @@ Sì.
 
 ---
 
-## SCENA 2: IL SUPERSTITE
+## SCENE 2: THE SURVIVOR
 
 **INTERNO. INFERMERIA DEL PORTO. MATTINA.**
 
@@ -144,7 +144,7 @@ Una firma. Non ho mai visto la faccia.
 
 *Sandokan resta immobile. Nella sua testa, qualcosa si muove: un nome che non conosce ancora, un ingranaggio che non vede.*
 
-**[SCELTA, il destino di Crane]**
+**[CHOICE, il destino di Crane]**
 - **A. Liberarlo.** Una zattera, acqua, viveri, e la direzione di Labuan. Crane porterà la sua testimonianza agli inglesi, che sapranno così che gli uomini di Mompracem hanno cercato di salvare i passeggeri. I Falchi (i giovani guerrieri) non lo perdoneranno.
 - **B. Tenerlo, in attesa di un riscatto o di una trattativa.** I Falchi sono soddisfatti. Mak Tijah no: non vuole un prigioniero in infermeria, e dice che è un modo di restare colpevoli.
 - **C. Lasciarlo ai Falchi.** Giustizia sommaria. Il capitolo prosegue, ma Crane non testimonierà mai, e una verità che Sandokan avrebbe potuto sapere sparisce con lui.
@@ -153,7 +153,7 @@ Una firma. Non ho mai visto la faccia.
 
 ---
 
-## SCENA 3: IL VILLAGGIO
+## SCENE 3: THE VILLAGE
 
 **ESTERNO. VILLAGGIO DI MOMPRACEM. MATTINA.**
 
@@ -192,7 +192,7 @@ Non lo so.
 
 ---
 
-## SCENA 4: IL CONSIGLIO
+## SCENE 4: THE COUNCIL
 
 **INTERNO. SALA DEL CONSIGLIO, FORTEZZA. GIORNO.**
 
@@ -221,7 +221,7 @@ Ti chiedo una cosa. Una sola, e voglio una risposta.
 (a bassa voce, solo per lui)
 Lo sapevi?
 
-**[SCELTA, come rispondere a Kirana]**
+**[CHOICE, come rispondere a Kirana]**
 - **A. "No."** La verità. Kirana ci crede, a metà.
 - **B. "Lo so adesso."** Anche questa è la verità, e pesa più della prima. Kirana lo nota.
 - **C. "Non è affar tuo."** Kirana annuisce lentamente, e la sua fiducia scende.
@@ -263,7 +263,7 @@ Basta.
 **SANDOKAN**
 Abbiamo riso per qualche giorno. Dobbiamo decidere come dividerlo.
 
-**[SCELTA, la divisione delle riserve (la decisione principale del capitolo)]**
+**[CHOICE, la divisione delle riserve (la decisione principale del capitolo)]**
 *Il giocatore ha quattro "quote" di riso, e ne distribuisce:*
 - **Le famiglie** (Mak Tijah, Pak Abdul): donne, bambini, vecchi.
 - **I Falchi e la flotta** (Rambai, Giro-Batol): chi deve combattere e riparare.
@@ -295,7 +295,7 @@ Un giorno qualcuno lo farà. Spero che tu sia pronto.
 
 ---
 
-## SCENA 5: LA PARTENZA DI YANEZ
+## SCENE 5: YANEZ'S DEPARTURE
 
 **ESTERNO. MOLO DI MOMPRACEM. SERA.**
 
@@ -384,7 +384,7 @@ Non ti succederà niente. E a loro nemmeno.
 
 ---
 
-## SCENA 6: LA NOTTE
+## SCENE 6: THE NIGHT
 
 **ESTERNO. ROCCA DI MOMPRACEM. NOTTE.**
 
@@ -430,20 +430,20 @@ Aveva nove anni.
 
 *Kirana non risponde. Resta lì, con la lanterna accanto, finché la luce non si abbassa.*
 
-**DISSOLVENZA IN NERO.**
+**FADE TO BLACK.**
 
-**FINE DEL CAPITOLO 1.**
+**END OF CHAPTER 1.**
 
 ---
 
-## NOTE DI GIOCO
+## GAME NOTES
 
-### Meccaniche
+### Mechanics
 - **Esplorazione della base**: la scena 3 è la prima volta che il giocatore ha controllo libero. I dialoghi facoltativi servono a costruire l'immagine di Mompracem come luogo abitato, non solo come covo.
 - **Il Consiglio** è il primo vero sistema di decisioni a risorse limitate. La quantità di riso è un numero visibile, e le scelte si accumulano su un "umore" di quattro fazioni (famiglie, Falchi, bugis, flotta) che influenzerà i capitoli 5, 10 e 15.
 - **Il superstite** è il primo personaggio la cui sorte il giocatore decide. È anche una prova che esiste una verità da trovare, e che non è dove sembra.
 
-### Effetti delle scelte
+### Effects of the choices
 | Scelta | Effetto narrativo | Effetto sul Registro dei Debiti |
 |--------|-------------------|--------------------------------|
 | **Crane liberato** | Testimone vivo. Se Harcourt lo incontra (cap. 4 o 8), saprà che i pirati hanno tentato di salvare le passeggere, e le sue certezze incrinano. I Falchi se ne ricordano. | **D6**, Sandokan deve ad Abel Crane la verità (peso 1). Si paga quando Crane sa cosa è successo alle passeggere. |
@@ -458,14 +458,14 @@ Aveva nove anni.
 | **Riso: parti uguali** | Tutti scontenti allo stesso modo, nessun fronte aperto. | Nessun cambiamento immediato. |
 | **Sempre** (scena finale con Giro-Batol) | "Non ti succederà niente. E a loro nemmeno." | **D15**, Sandokan deve a Giro-Batol la salvezza della sua famiglia (promessa, peso 2). |
 
-### Cosa il giocatore deve portarsi via
+### What the player should take away
 1. Mompracem è un'isola vera, con persone che dipendono da Sandokan e che pagano le sue scelte.
 2. Sandokan non è il cuore ardente che crede di essere: nel consiglio decide tra due ingiustizie, e nessuno gli dice di no.
 3. Kirana e Mak Tijah sono le due voci che non gli perdonano niente. Restano accanto a lui lo stesso.
 4. Yanez ha qualcosa da dire e non lo dice. Sandokan lo vede e non chiede.
 5. Giro-Batol ha un problema che non confessa.
 
-### Fili aperti per i capitoli successivi
+### Open threads for later chapters
 - La goletta senza luci (Giro-Batol lo chiede; Sandokan sa che Yanez ha mentito, o ha sbagliato). Cap. 8 e 10.
 - Il capitano Crane e il carico cambiato all'ultimo, "ordini della Compagnia". Cap. 5 e 13.
 - Il nome Harcourt, la *Vigilant* e il giuramento di cercare la Tigre. Cap. 4, 8.

@@ -1,0 +1,76 @@
+{
+  "choices": {
+    "C5_COUNCIL": {
+      "A": [
+        "mood hawks +1",
+        "mood bugis -1",
+        "mood fleet +1",
+        "flag CONVOY_RAIDED true",
+        "relation mak_tijah -1"
+      ],
+      "B": [
+        "mood families +1",
+        "mood hawks -1",
+        "mood bugis +1",
+        "relation kirana +1"
+      ],
+      "C": [
+        "mood hawks -1"
+      ]
+    },
+    "C5_Q1": {
+      "A": [],
+      "B": [
+        "count THREAD_CRACKED +1",
+        "flag HALE_SAID true"
+      ],
+      "C": [
+        "count THREAD_BROKEN +1"
+      ]
+    },
+    "C5_Q2": {
+      "A": [
+        "debt D17 open 2",
+        "flag DAENG_ACCUSED true"
+      ],
+      "B": [
+        {
+          "if": "C2_LEAD == B",
+          "then": [
+            "count THREAD_CRACKED +1"
+          ]
+        }
+      ],
+      "C": [
+        "count THREAD_BROKEN +1"
+      ],
+      "D": [
+        "count THREAD_BROKEN +1",
+        "flag D9_KNOWN_TO_SANDOKAN true"
+      ]
+    },
+    "C5_Q3": {
+      "A": [
+        "debt D1 weight +1"
+      ],
+      "B": [],
+      "C": [
+        "flag TOMORROW_ACTIVE true"
+      ]
+    }
+  },
+  "scene_start": {
+    "4": [
+      "reset THREAD_BROKEN",
+      "reset THREAD_CRACKED"
+    ]
+  },
+  "scene_end": {
+    "4": [
+      "flag SANDOKAN_GOES_TO_SULAWESI true"
+    ],
+    "6": [
+      "flag C5_MESSAGE true"
+    ]
+  }
+}
